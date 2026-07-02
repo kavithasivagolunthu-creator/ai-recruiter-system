@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# AI / ML project specific
+data/
+embeddings/
+models/
+*.npy
+*.pkl
+*.faiss
+*.index
+*.bin
